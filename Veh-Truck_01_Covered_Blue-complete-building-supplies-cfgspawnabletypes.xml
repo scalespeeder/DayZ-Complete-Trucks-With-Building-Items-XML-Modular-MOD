@@ -2,8 +2,6 @@
 
 <!-- this code will make new spawns of Truck_01_Covered_Blue to spawn complete & with building items, fuel & tyre repair in cargo.
 
-If used with the types file that adjusts the min max of logs, planks and metal sheets, they will be in cargo too.
-
 To use, stop your server, then copy this file into the "custom" folder inside your mission directory
 
 eg
